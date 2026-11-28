@@ -33,6 +33,16 @@ The benchmark incorporates **183 Base–Preserve–Change triplets** to examine 
 
 The Specification-Boundary Diagnostics provide targeted evaluation of 16 Modelica semantic dimensions.
 
+## Reference Answers
+
+[`reference_answers/`](reference_answers/README.md) contains one canonical
+reference answer for every public task. The answers are for local scoring and
+independent auditing only; they must not be included in a model-facing prompt
+or request payload. They are grounded in the Modelica Language Specification
+(MLS) 3.7. OpenModelica 1.27.1 can corroborate applicable flattened connection
+and equation constraints, but the language specification remains the semantic
+authority.
+
 ## Evaluation Conditions
 
 ASCE supports multiple information conditions:
@@ -46,5 +56,5 @@ ASCE supports multiple information conditions:
 
 [`scripts/`](scripts/README.md) contains a minimal, standard-library client
 for sending one stored JSON prompt to an OpenAI-compatible Chat Completions
-endpoint. It forwards the selected question only and does not include Gold,
-scoring, Oracle, or experiment records.
+endpoint. It forwards the selected question only and does not include reference
+answers, scoring, Oracle evidence, or experiment records.
