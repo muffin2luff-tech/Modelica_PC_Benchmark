@@ -35,12 +35,7 @@ The Specification-Boundary Diagnostics provide targeted evaluation of 16 Modelic
 
 ## Answers
 
-[`answers/`](answers/README.md) contains one canonical answer for every public
-task. The answers are for local scoring only; they must not be included in a
-model-facing prompt or request payload. They are grounded in the Modelica
-Language Specification (MLS) 3.7. OpenModelica 1.27.1 can corroborate
-applicable flattened connection and equation constraints, but the language
-specification remains the semantic authority.
+See [`answers/`](answers/README.md) for one canonical answer per public task.
 
 ## Evaluation Conditions
 
