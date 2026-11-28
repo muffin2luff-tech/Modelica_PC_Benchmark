@@ -33,19 +33,6 @@ The benchmark incorporates **183 Base–Preserve–Change triplets** to examine 
 
 The Specification-Boundary Diagnostics provide targeted evaluation of 16 Modelica semantic dimensions.
 
-## Reference-Answer Policy
-
-Gold answers, scoring code, source Oracles, and compiler evidence are
-deliberately omitted from this public question package. Keeping them separate
-preserves the Strict-Blind presentation for future model evaluation and avoids
-accidentally placing reference answers in a model request.
-
-For applicable core connection and equation instances, independent reviewers
-can run OpenModelica 1.27.1 to reproduce flattened constraints and combine
-them with the Modelica Language Specification 3.7 to derive the queried
-answer. Compiler output is corroborating evidence, not the Gold authority: it
-does not automatically adjudicate every Specification-Boundary Diagnostic.
-
 ## Evaluation Conditions
 
 ASCE supports multiple information conditions:
