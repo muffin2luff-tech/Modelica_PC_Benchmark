@@ -33,15 +33,6 @@ The benchmark incorporates **183 Base–Preserve–Change triplets** to examine 
 
 The Specification-Boundary Diagnostics provide targeted evaluation of 16 Modelica semantic dimensions.
 
-## Evaluation Conditions
-
-ASCE supports multiple information conditions:
-
-- **Unassisted:** Modelica source code and the semantic question.
-- **Z1 — Rule Guidance:** Additional relevant Modelica specification rules.
-- **Z2 — Compiler Metadata:** Limited compiler-provided metadata.
-- **Z3 — Compiler Connection Equations:** Compiler-provided connection equations for selected cross-mechanism tasks.
-
 ## API Example
 
 [`scripts/`](scripts/README.md) contains a minimal, standard-library client
