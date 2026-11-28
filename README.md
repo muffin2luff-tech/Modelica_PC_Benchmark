@@ -1,6 +1,6 @@
 # ASCE Benchmark
 
-**ASCE (Acausal Semantic Contrastive Evaluation)** is a specification-grounded benchmark for evaluating large language models' (LLMs') understanding of Modelica semantics. Its primary benchmark partition focuses on bounded static semantic elaboration; a separate diagnostic partition covers selected event, clocked, and state-machine semantics.
+**ASCE (Acausal Semantic Contrastive Evaluation)** is a specification-grounded benchmark for evaluating large language models' (LLMs') understanding of Modelica semantics. Its main benchmark collections focus on bounded static semantic elaboration. A separate Specification-Boundary Diagnostics partition covers selected specification-defined features, including redeclaration, event iteration, synchronous clocks, arrays, connection operators, and state machines.
 
 The benchmark focuses on semantic reasoning and contrastive evaluation, examining whether LLMs can correctly interpret Modelica programs and distinguish between semantics-preserving and semantics-changing transformations.
 
