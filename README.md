@@ -33,10 +33,6 @@ The benchmark incorporates **183 Base–Preserve–Change triplets** to examine 
 
 The Specification-Boundary Diagnostics provide targeted evaluation of 16 Modelica semantic dimensions.
 
-## Answers
-
-See [`answers/`](answers/README.md) for one canonical answer per public task.
-
 ## Evaluation Conditions
 
 ASCE supports multiple information conditions:
@@ -52,3 +48,7 @@ ASCE supports multiple information conditions:
 for sending one stored JSON prompt to an OpenAI-compatible Chat Completions
 endpoint. It forwards the selected question only and does not include answers,
 scoring, Oracle evidence, or experiment records.
+
+## Answers
+
+See [`answers/`](answers/README.md) for task answers.

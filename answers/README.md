@@ -1,7 +1,6 @@
 # Answers
 
-`answers.jsonl` contains one canonical answer for each of the 593 public
-benchmark tasks.
+`answers.jsonl` contains one answer for each of the 593 benchmark tasks.
 
 Answers are grounded in the Modelica Language Specification (MLS)
 3.7. For applicable connection and equation tasks, OpenModelica 1.27.1 can be
@@ -22,4 +21,4 @@ model-facing materials.
 - `task_id`: unique benchmark task identifier.
 - `collection`: `benchmark_P1_545` or `benchmark_P2_48`.
 - `target` and `answer_type`: task response contract.
-- `answer`: canonical answer for local evaluation.
+- `answer`: answer used for local evaluation.
